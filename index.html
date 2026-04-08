@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon Clone</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f3f3f3;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #131921;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        .search-box input {
+            padding: 8px;
+            width: 300px;
+        }
+
+        /* Products */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .card button {
+            background: orange;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .card button:hover {
+            background: darkorange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">Amazon</div>
+        <div class="search-box">
+            <input type="text" placeholder="Search products...">
+        </div>
+        <div>Account</div>
+    </div>
+
+    <!-- Products Section -->
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="">
+            <h3>Product 1</h3>
+            <p>$20</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="">
+            <h3>Product 2</h3>
+            <p>$35</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="">
+            <h3>Product 3</h3>
+            <p>$50</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="">
+            <h3>Product 4</h3>
+            <p>$15</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
